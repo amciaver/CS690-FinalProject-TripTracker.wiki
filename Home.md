@@ -3,7 +3,7 @@ Welcome to the CS690-FinalProject-TripTracker wiki!
 ### Business Requirement
 
 
-To create a software that aims to organize and increase the amount of information documented from photos, costs, and notes by 10% while tracking trips. 
+To create a software that aims to organize and increase the amount of information documented from photos, costs, and notes by 10% while tracking trips. Information such as times, places and names will be stored and read from separate files and records may be reported for insights on a specific trip. 
 
 ### Use Cases
 * UC1: Track a Photo
