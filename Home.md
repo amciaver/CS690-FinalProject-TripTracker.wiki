@@ -10,21 +10,23 @@ To create a software that aims to organize and increase the amount of informatio
     * [FR1: Save Information to File](https://github.com/amciaver/CS690-FinalProject-TripTracker/issues/1)
     * [FR2: Date and Time Stamp Entered Information](https://github.com/amciaver/CS690-FinalProject-TripTracker/issues/4)
     * [FR3: Save a Photo](https://github.com/amciaver/CS690-FinalProject-TripTracker/issues/7)
+    * [NFR1: User Friendly](https://github.com/amciaver/CS690-FinalProject-TripTracker/issues/12)
 * UC2: Track a Cost
     * [FR4: Save Information to File](https://github.com/amciaver/CS690-FinalProject-TripTracker/issues/2)
     * [FR5: Date and Time Stamp Entered Information](https://github.com/amciaver/CS690-FinalProject-TripTracker/issues/5)
+    * [NFR2: User Friendly](https://github.com/amciaver/CS690-FinalProject-TripTracker/issues/13)
 * UC3: Track a Note
     * [FR6: Save Information to File](https://github.com/amciaver/CS690-FinalProject-TripTracker/issues/3)
     * [FR7: Date and Time Stamp Entered Information](https://github.com/amciaver/CS690-FinalProject-TripTracker/issues/6)
+    * [NFR3: User Friendly](https://github.com/amciaver/CS690-FinalProject-TripTracker/issues/14)
 * UC4: Display Trip Records
     * [FR8: Read File Information](https://github.com/amciaver/CS690-FinalProject-TripTracker/issues/8)
     * [FR9: Display Information In Table](https://github.com/amciaver/CS690-FinalProject-TripTracker/issues/10)
+    * [NFR4: User Friendly](https://github.com/amciaver/CS690-FinalProject-TripTracker/issues/15)
 * UC5: Total Trip Cost
     * [FR10: Read File Information](https://github.com/amciaver/CS690-FinalProject-TripTracker/issues/9)
     * [FR11: Display Sum of Costs](https://github.com/amciaver/CS690-FinalProject-TripTracker/issues/11)
-
-### Non-Functional Requirements
-* [NFR1: User Friendly](https://github.com/amciaver/CS690-FinalProject-TripTracker/issues/12)
+    * [NFR5: User Friendly](https://github.com/amciaver/CS690-FinalProject-TripTracker/issues/17)
 
 ### Constraints
 * The UI will be console-based
