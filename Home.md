@@ -24,4 +24,4 @@ To create a software that aims to organize and increase the amount of informatio
     * [FR11: Display Sum of Costs](https://github.com/amciaver/CS690-FinalProject-TripTracker/issues/11)
 
 ### Non-Functional Requirements
-* [NFR1: System shall be user friendly](url)
+* [NFR1: System shall be user friendly](https://github.com/amciaver/CS690-FinalProject-TripTracker/issues/12)
