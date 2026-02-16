@@ -7,19 +7,19 @@ To create a software that aims to organize and increase the amount of informatio
 
 ### Use Cases
 * UC1: Track a Photo
-    * FR1: Save Information to File
-    * FR2: Date and Time Stamp Entered Information
-    * FR3: Save a Photo
+    * [FR1: Save Information to File](https://github.com/amciaver/CS690-FinalProject-TripTracker/issues/1)
+    * [FR2: Date and Time Stamp Entered Information](https://github.com/amciaver/CS690-FinalProject-TripTracker/issues/4)
+    * [FR3: Save a Photo](https://github.com/amciaver/CS690-FinalProject-TripTracker/issues/7)
 * UC2: Track a Cost
-    * FR4: Save Information to File
-    * FR5: Date and Time Stamp Entered Information
+    * [FR4: Save Information to File](https://github.com/amciaver/CS690-FinalProject-TripTracker/issues/2)
+    * [FR5: Date and Time Stamp Entered Information](https://github.com/amciaver/CS690-FinalProject-TripTracker/issues/5)
 * UC3: Track a Note
-    * FR6: Save Information to File
-    * FR7: Date and Time Stamp Entered Information
+    * [FR6: Save Information to File](https://github.com/amciaver/CS690-FinalProject-TripTracker/issues/3)
+    * [FR7: Date and Time Stamp Entered Information](https://github.com/amciaver/CS690-FinalProject-TripTracker/issues/6)
 * UC4: Display Trip Records
-    * FR8: Read File Information
-    * FR9: Display Information In Table
+    * [FR8: Read File Information](https://github.com/amciaver/CS690-FinalProject-TripTracker/issues/8)
+    * [FR9: Display Information In Table](https://github.com/amciaver/CS690-FinalProject-TripTracker/issues/10)
 * UC5: Total Trip Cost
-    * FR10: Read File Information
-    * FR11: Display Sum of Costs
+    * [FR10: Read File Information](https://github.com/amciaver/CS690-FinalProject-TripTracker/issues/9)
+    * [FR11: Display Sum of Costs](https://github.com/amciaver/CS690-FinalProject-TripTracker/issues/11)
 
