@@ -32,3 +32,9 @@ To create a software that aims to organize and increase the amount of informatio
 
 ### Prioritiziation
 * Features that save data will be prioritized over features that report data as data must exist first. As such, functional requirements listed under UC1-UC3 will have priority over requirements listed under UC4 and UC5. Requirements under UC4 will have priority over requirements UC5 as customer did not explicitly state need for summing trip cost. 
+* High Priority
+    * FR1- FR7
+* Medium Priority
+    * FR8 and FR9
+* Low Priority
+    * FR10 and FR11
