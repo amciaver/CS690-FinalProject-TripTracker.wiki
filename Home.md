@@ -23,3 +23,5 @@ To create a software that aims to organize and increase the amount of informatio
     * [FR10: Read File Information](https://github.com/amciaver/CS690-FinalProject-TripTracker/issues/9)
     * [FR11: Display Sum of Costs](https://github.com/amciaver/CS690-FinalProject-TripTracker/issues/11)
 
+### Non-Functional Requirements
+* [NFR1: System shall be user friendly](url)
