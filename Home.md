@@ -25,3 +25,7 @@ To create a software that aims to organize and increase the amount of informatio
 
 ### Non-Functional Requirements
 * [NFR1: User Friendly](https://github.com/amciaver/CS690-FinalProject-TripTracker/issues/12)
+
+### Constraints
+* The UI will be console-based
+* The latest dotnet version will be used
