@@ -29,3 +29,6 @@ To create a software that aims to organize and increase the amount of informatio
 ### Constraints
 * The UI will be console-based
 * The latest dotnet version will be used
+
+### Prioritiziation
+* Features that save data will be prioritized over features that report data as data must exist first. As such, functional requirements listed under UC1-UC3 will have priority over requirements listed under UC4 and UC5. Requirements under UC4 will have priority over requirements UC5 as customer did not explicitly state need for summing trip cost. 
