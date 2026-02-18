@@ -20,8 +20,8 @@ To create a software that aims to organize the information documented from photo
     * [FR8: Read File Information From Recorded Trips](https://github.com/amciaver/CS690-FinalProject-TripTracker/issues/8)
     * [FR9: Display Information In Table](https://github.com/amciaver/CS690-FinalProject-TripTracker/issues/10)
 * UC5: Manage Trip Records
-    * [FR10: Read File Information](https://github.com/amciaver/CS690-FinalProject-TripTracker/issues/9)
-    * [FR11: Display Sum of Costs](https://github.com/amciaver/CS690-FinalProject-TripTracker/issues/11)
+    * [FR10: Edit Tracked Entry Information](https://github.com/amciaver/CS690-FinalProject-TripTracker/issues/9)
+    * [FR11: Remove Tracked Entry](https://github.com/amciaver/CS690-FinalProject-TripTracker/issues/11)
 
 ### Non-Functional Requirements
 * [NFR1: User Friendly](https://github.com/amciaver/CS690-FinalProject-TripTracker/issues/12)
