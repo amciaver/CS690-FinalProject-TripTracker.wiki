@@ -7,17 +7,17 @@ To create a software that aims to organize the information documented from photo
 
 ### Use Cases
 * UC1: Track a Photo
-    * [FR1: Save Information to File](https://github.com/amciaver/CS690-FinalProject-TripTracker/issues/1)
+    * [FR1: Save Photo Information to File](https://github.com/amciaver/CS690-FinalProject-TripTracker/issues/1)
     * [FR2: Date and Time Stamp Entered Information](https://github.com/amciaver/CS690-FinalProject-TripTracker/issues/4)
     * [FR3: Save a Photo](https://github.com/amciaver/CS690-FinalProject-TripTracker/issues/7)
 * UC2: Track a Cost
-    * [FR4: Save Information to File](https://github.com/amciaver/CS690-FinalProject-TripTracker/issues/2)
+    * [FR4: Save Cost Information to File](https://github.com/amciaver/CS690-FinalProject-TripTracker/issues/2)
     * [FR5: Date and Time Stamp Entered Information](https://github.com/amciaver/CS690-FinalProject-TripTracker/issues/5)
 * UC3: Track a Note
-    * [FR6: Save Information to File](https://github.com/amciaver/CS690-FinalProject-TripTracker/issues/3)
+    * [FR6: Save Note Information to File](https://github.com/amciaver/CS690-FinalProject-TripTracker/issues/3)
     * [FR7: Date and Time Stamp Entered Information](https://github.com/amciaver/CS690-FinalProject-TripTracker/issues/6)
 * UC4: Display Trip Records
-    * [FR8: Read File Information](https://github.com/amciaver/CS690-FinalProject-TripTracker/issues/8)
+    * [FR8: Read File Information From Recorded Trips](https://github.com/amciaver/CS690-FinalProject-TripTracker/issues/8)
     * [FR9: Display Information In Table](https://github.com/amciaver/CS690-FinalProject-TripTracker/issues/10)
 * UC5: Total Trip Cost
     * [FR10: Read File Information](https://github.com/amciaver/CS690-FinalProject-TripTracker/issues/9)
@@ -25,10 +25,11 @@ To create a software that aims to organize the information documented from photo
 
 ### Non-Functional Requirements
 * [NFR1: User Friendly](https://github.com/amciaver/CS690-FinalProject-TripTracker/issues/12)
-* The software shall be easy to navigate for the user. 
+
+The software shall have an intuitive interface and will require minimal inputs from the user. 
 
 ### Constraints
-* The UI will be console-based
+* The System UI shall be console-based
 * The latest dotnet version will be used
 
 ### Prioritization
