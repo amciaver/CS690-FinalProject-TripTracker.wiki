@@ -39,3 +39,6 @@ To create a software that aims to organize and increase the amount of informatio
     * FR8 and FR9
 * Low Priority
     * FR10 and FR11
+
+### Prototype
+[Link to Prototype Page](https://github.com/amciaver/CS690-FinalProject-TripTracker/wiki/Prototype)
