@@ -7,18 +7,23 @@ To create a software that aims to organize the user's information documented fro
 
 ### Use Cases
 * UC1: Track a Photo
+Description: Store information related to trip photo entries
     * [FR1: Save Photo Information to File](https://github.com/amciaver/CS690-FinalProject-TripTracker/issues/1)
     * [FR2: Date and Time Stamp Photo Entry](https://github.com/amciaver/CS690-FinalProject-TripTracker/issues/4)
 * UC2: Track a Cost
+Description: Store information related to trip cost entries
     * [FR3: Save Cost Information to File](https://github.com/amciaver/CS690-FinalProject-TripTracker/issues/2)
     * [FR4: Date and Time Stamp Cost Entry](https://github.com/amciaver/CS690-FinalProject-TripTracker/issues/5)
 * UC3: Track a Note
+Description: Store information related to trip note entries
     * [FR5: Save Note Information to File](https://github.com/amciaver/CS690-FinalProject-TripTracker/issues/3)
     * [FR6: Date and Time Stamp Note Entry](https://github.com/amciaver/CS690-FinalProject-TripTracker/issues/6)
 * UC4: Display Trip Records
+Description: View a trip's photo, note, and cost entries
     * [FR7: Read File Information From Recorded Trips](https://github.com/amciaver/CS690-FinalProject-TripTracker/issues/8)
     * [FR8: Display Information In Table](https://github.com/amciaver/CS690-FinalProject-TripTracker/issues/10)
 * UC5: Manage Trip Records
+Description: Edit photo, note and cost entries of a trip
     * [FR9: Edit Tracked Entry Information](https://github.com/amciaver/CS690-FinalProject-TripTracker/issues/9)
     * [FR10: Remove Tracked Entry](https://github.com/amciaver/CS690-FinalProject-TripTracker/issues/11)
 
