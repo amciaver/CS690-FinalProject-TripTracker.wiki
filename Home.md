@@ -26,6 +26,10 @@ To create a software that aims to organize the user's information documented fro
   * Description: Edit photo, note and cost entries of a trip's records
     * [FR9: Edit Tracked Entry Information](https://github.com/amciaver/CS690-FinalProject-TripTracker/issues/9)
     * [FR10: Remove Tracked Entry](https://github.com/amciaver/CS690-FinalProject-TripTracker/issues/11)
+* UC5: Total Trip Cost
+  * Description: Report the sum of all costs of a selected trip
+    * [FR11: Read Cost Entries Information](https://github.com/amciaver/CS690-FinalProject-TripTracker/issues/9)
+    * [FR12: Display Sum of Cost Entries](https://github.com/amciaver/CS690-FinalProject-TripTracker/issues/11)
 
 ### Non-Functional Requirements
 * [NFR1: User Friendly](https://github.com/amciaver/CS690-FinalProject-TripTracker/issues/12)
