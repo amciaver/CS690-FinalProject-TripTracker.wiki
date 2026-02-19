@@ -35,11 +35,11 @@ The software shall have an intuitive interface and will require minimal inputs f
 * Features that save data will be prioritized over features that report data as data must exist first. As such, functional requirements listed under UC1-UC3 will have priority over requirements listed under UC4 and UC5. Reporting data will be prioritized over managing data to provide the core software functionality of reviewing a trip's history first. 
 
 * High Priority
-    * FR1- FR7
+    * FR1- FR6
 * Medium Priority
-    * FR8 and FR9
+    * FR7 and FR8
 * Low Priority
-    * FR10 and FR11
+    * FR9 and FR10
 
 ### Prototype
 [Link to Prototype Page](https://github.com/amciaver/CS690-FinalProject-TripTracker/wiki/Prototype)
