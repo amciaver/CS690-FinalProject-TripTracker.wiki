@@ -32,7 +32,7 @@ The software shall have an intuitive interface and will require minimal inputs f
 * The latest dotnet version will be used
 
 ### Prioritization
-* Features that save data will be prioritized over features that report data as data must exist first. As such, functional requirements listed under UC1-UC3 will have priority over requirements listed under UC4 and UC5.
+* Features that save data will be prioritized over features that report data as data must exist first. As such, functional requirements listed under UC1-UC3 will have priority over requirements listed under UC4 and UC5. Reporting data will be prioritized over managing data to provide the core software functionality of reviewing a trip's history first. 
 
 * High Priority
     * FR1- FR7
