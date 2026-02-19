@@ -41,14 +41,14 @@ The software shall have an intuitive interface and will require minimal inputs f
 * The latest dotnet version will be used
 
 ### Prioritization
-* The features that save photo data and report data will be prioritized to ensure the system is providing core functionality. Once verified, other data sources such as notes and costs can be implemented to prevent any incompatibilities that may occur between data storage and report functions. Reporting trip data will be prioritized over managing data to provide value to the user about a trip's history. 
+* The features that save photo data and report data will be prioritized to ensure the system is providing core functionality. Once verified, other data sources such as notes and costs can be implemented to prevent any incompatibilities that may occur between data storage and report functions. Reporting trip data will be prioritized over managing data and totalizing trip costs to provide value to the user about a trip's history first. 
 
 * High Priority
     * FR1, FR2, FR7, FR8
 * Medium Priority
     * FR3 - FR6
 * Low Priority
-    * FR9 and FR10
+    * FR9- FR12
 
 ### Prototype
 [Link to Prototype Page](https://github.com/amciaver/CS690-FinalProject-TripTracker/wiki/Prototype)
