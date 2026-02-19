@@ -28,8 +28,8 @@ To create a software that aims to organize the user's information documented fro
     * [FR10: Remove Tracked Entry](https://github.com/amciaver/CS690-FinalProject-TripTracker/issues/11)
 * UC6: Total Trip Cost
   * Description: Report the sum of all costs of a selected trip
-    * [FR11: Read Cost Entries Information](https://github.com/amciaver/CS690-FinalProject-TripTracker/issues/9)
-    * [FR12: Display Sum of Cost Entries](https://github.com/amciaver/CS690-FinalProject-TripTracker/issues/11)
+    * [FR11: Read Cost Entries Information](https://github.com/amciaver/CS690-FinalProject-TripTracker/issues/18)
+    * [FR12: Display Sum of Cost Entries](https://github.com/amciaver/CS690-FinalProject-TripTracker/issues/19)
 
 ### Non-Functional Requirements
 * [NFR1: User Friendly](https://github.com/amciaver/CS690-FinalProject-TripTracker/issues/12)
