@@ -1,7 +1,5 @@
 Welcome to the CS690-FinalProject-TripTracker wiki!
 
-Welcome to the CS690-FinalProject-TripTracker wiki!
-
 ### Business Requirement
 
 
