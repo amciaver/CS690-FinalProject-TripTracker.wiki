@@ -11,7 +11,7 @@
 ![UC4_ Display Trip Records](https://github.com/user-attachments/assets/5e488e2e-740f-49c0-b938-0afb4b89eb7e)
 
 ### UC5: Manage Trip Records
-![UC5_ Manage Trip Records](https://github.com/user-attachments/assets/b989c5e7-5908-473f-bd00-935d79a7a867)
+![UC5_ Manage Trip Records (2)](https://github.com/user-attachments/assets/d2063b48-4bad-4971-a9e6-4ef79c7ff2f9)
 
 ### UC6: Total Trip Costs
 ![UC6_ Total Trip Cost](https://github.com/user-attachments/assets/66a0ce30-cd34-4540-add0-17f8965aa08f)
