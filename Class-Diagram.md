@@ -2,4 +2,4 @@
 
 Classes used  in the system for tracking entries of notes, photos, and costs for a selected trip. 
 
-![Class Diagram 2](https://github.com/user-attachments/assets/e4012bf4-a219-48ef-9150-41be2e94f19c)
+<img width="670" height="472" alt="Class Diagram 3" src="https://github.com/user-attachments/assets/756fdc28-6e3d-4019-b2d3-48600d45698c" />
