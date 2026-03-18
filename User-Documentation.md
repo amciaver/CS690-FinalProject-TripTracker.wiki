@@ -28,15 +28,20 @@ By selecting Track Photo from the Select Action screen, you will be prompted to 
 
 **1) Photo name:** Give a name for the photo. 
 
+
 <img width="275" height="97" alt="image" src="https://github.com/user-attachments/assets/1b375e37-4a61-4d17-8f8b-f4e4ddfab16c" />
 
 **2) Photo location:** Enter where the photo was taken.
+
 
 <img width="304" height="59" alt="image" src="https://github.com/user-attachments/assets/3b2b4230-7ff0-40f9-bc56-cd6d7b688104" />
 
 **3) Photo Time of Day:** Select when the photo was taken.
 
+
 <img width="458" height="107" alt="image" src="https://github.com/user-attachments/assets/60820f59-d28e-4966-a1e2-5d1b624ab702" />
+
+
 
 Your photo information will then be stored in the file for the trip selected. 
 
@@ -47,15 +52,21 @@ By selecting Track Cost from the Select Action screen, you will be prompted to e
 
 **1) Cost description:** Give a description for the cost. 
 
+
 <img width="261" height="98" alt="image" src="https://github.com/user-attachments/assets/c37f1aa4-f6e6-4faa-9e05-a65bd169d6e0" />
 
+
 **2) Cost price:** Enter the price of the purchase.
+
 
 <img width="227" height="50" alt="image" src="https://github.com/user-attachments/assets/bbc5ed4a-6667-4b63-91f3-48b7beb7bde4" />
 
 **3) Cost location:** Enter where the purchase was made.
 
+
 <img width="346" height="37" alt="image" src="https://github.com/user-attachments/assets/301829ad-feb9-4ec6-ac94-5096baa52c30" />
+
+
 
 Your cost information will then be stored in the file for the trip selected. 
 
@@ -66,16 +77,22 @@ By selecting Track Note from the Select Action screen, you will be prompted to e
 
 **1) Note name:** Give a name for the note. 
 
+
 <img width="316" height="87" alt="image" src="https://github.com/user-attachments/assets/cf743443-2054-4189-8fbb-2f5f058aa346" />
 
 
 **2) Note description :** Enter the core information you'd like to capture.
 
+
 <img width="455" height="44" alt="image" src="https://github.com/user-attachments/assets/feb2bfc2-d295-4582-bfe8-8b0e5ca46e9d" />
+
 
 **3) Note source:** Enter a source the information. i.e. a specific person, place, location, etc. 
 
+
 <img width="398" height="43" alt="image" src="https://github.com/user-attachments/assets/71616e9a-fc7f-4c88-8c7b-6fee8cf602ef" />
+
+
 
 Your note information will then be stored in the file for the trip selected. 
 
