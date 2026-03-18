@@ -9,5 +9,29 @@ The purpose of this document is to replicate the development environment for thi
   * `git clone https://github.com/amciaver/CS690-FinalProject-TripTracker`
 
 # Testing
-* Change the working directory to the solution folder
-  # `cd TripTracker`
+*  CD into the solution folder
+   * `cd TripTrackerProject`
+* Ensure the application features perform as expected, unit tests will be implemented in future iterations
+
+
+# Running the software
+* Go inside the project directory and run
+  * `cd TripTrackerProject` CD into solution folder
+  * `cd TripTrackerProject` CD into project folder
+  * `dotnet run`
+
+# Development
+Please follow the steps to contribute to the project:
+
+1. Create a branch
+1. Make changes
+1. Test locally
+1. Commit/push your branch
+1. Create a pull request
+
+# Making a release
+* Inside the solution directory
+  * `dotnet publish`
+  * Copy/paste `trips.txt` file to the publish folder noted in the output of the command
+  * `zip -r TripTrackerProject.zip * `to create the zip file of the executables
+* Create a new release in GitHub with the appropriate version number and any notes
