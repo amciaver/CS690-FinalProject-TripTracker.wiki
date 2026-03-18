@@ -6,16 +6,19 @@ Once you run the application you will be brought to the home page:
 
 From here, you can select from trips already created or you may choose to enter a new trip to track items in. 
 
+
 ### Enter New Trip
 You will be prompted to enter the name of the trip you'd like to track.
 
 <img width="301" height="79" alt="image" src="https://github.com/user-attachments/assets/284a48a4-3ee3-4ebc-b965-b298e04c79bd" />
+
 
 ### Select Action
 
 After selecting a trip, you may choose to add items such as the associated photos, costs, and notes. You may also display the records for the selected trip. If entering the Select Action screen from the Enter New Trip screen, the trip previously entered will automatically be selected as indicated in the console. 
 
 <img width="274" height="177" alt="image" src="https://github.com/user-attachments/assets/1c1b4a57-0bf0-4f2e-a5ac-2b3f35a8f7b3" />
+
 
 # Tracking Items
 ### Track Photo
@@ -36,6 +39,7 @@ By selecting Track Photo from the Select Action screen, you will be prompted to 
 
 Your photo information will then be stored in the file for the trip selected. 
 
+
 ### Track Cost
 
 By selecting Track Cost from the Select Action screen, you will be prompted to enter a description, price, and location of the purchase. 
@@ -53,6 +57,7 @@ By selecting Track Cost from the Select Action screen, you will be prompted to e
 <img width="346" height="37" alt="image" src="https://github.com/user-attachments/assets/301829ad-feb9-4ec6-ac94-5096baa52c30" />
 
 Your cost information will then be stored in the file for the trip selected. 
+
 
 ### Track Note
 
@@ -72,6 +77,7 @@ By selecting Track Note from the Select Action screen, you will be prompted to e
 <img width="398" height="43" alt="image" src="https://github.com/user-attachments/assets/71616e9a-fc7f-4c88-8c7b-6fee8cf602ef" />
 
 Your note information will then be stored in the file for the trip selected. 
+
 
 # Display Trip Records
 At the Select Action screen, you may view the photo, cost, and note information for the selected trip in a table by selecting Display Trip Records. 
