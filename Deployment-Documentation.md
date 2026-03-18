@@ -10,6 +10,6 @@ The purpose of this document is for a person to run and maintain the application
 * Install dotnet runtime [.NET Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/8.0)
 * Go inside the unzipped directory
 * Run the following command in the terminal
-  * `dotnet TripTracker.dll`
+  * `dotnet TripTrackerProject.dll`
 
 
