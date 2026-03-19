@@ -7,7 +7,7 @@ The purpose of this document is for a person to run and maintain the application
 * Unzip it onto your local machine
 
 ### Running the application
-* Install dotnet runtime [.NET Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/8.0)
+* Install dotnet runtime [.NET Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/10.0)
 * Go inside the unzipped directory
 * Run the following command in the terminal
   * `dotnet TripTrackerProject.dll`
