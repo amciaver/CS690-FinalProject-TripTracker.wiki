@@ -11,7 +11,7 @@ The purpose of this document is to replicate the development environment for thi
 # Testing
 *  CD into the solution folder
    * `cd TripTrackerProject`
-* Ensure the application features perform as expected, unit tests will be implemented in future iterations
+* Run the `dotnet test` command## 
 
 
 # Running the software
