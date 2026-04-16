@@ -100,7 +100,7 @@ Your note information will then be stored in the file for the trip selected.
 # Display Trip Records
 At the Select Action menu, you may view the photo, cost, and note information for the selected trip in a table by selecting Display Trip Records. 
 
-<img width="925" height="463" alt="image" src="https://github.com/user-attachments/assets/59e48862-be8c-4dae-91ce-519ed04c1511" />
+<img width="767" height="449" alt="image" src="https://github.com/user-attachments/assets/7ae77178-c5ed-4beb-9cee-0eda2a054338" />
 
 To display information for a different trip, you must first go back to the home screen by exiting and repeating the process. 
 
