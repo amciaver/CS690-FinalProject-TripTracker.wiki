@@ -18,7 +18,7 @@ You will be prompted to enter the name of the trip you'd like to track.
 
 After selecting a trip, you may choose to add items such as the associated photos, costs, and notes. You may also display the records for the selected trip. If entering the Select Action screen from the Enter New Trip screen, the trip previously entered will automatically be selected as indicated in the console. 
 
-<img width="345" height="213" alt="image" src="https://github.com/user-attachments/assets/610cfb1b-cfc3-445a-bc28-35e37ee47982" />
+<img width="266" height="248" alt="image" src="https://github.com/user-attachments/assets/b8c2b70c-39f9-4f8a-9466-5f27efdf2499" />
 
 
 # Tracking Items
