@@ -108,3 +108,26 @@ To display information for a different trip, you must first go back to the home 
 At the Select Action menu, you may display the sum of costs for currently selected trip by choosing Total Trip Cost.
 
 <img width="406" height="109" alt="image" src="https://github.com/user-attachments/assets/8551ea28-3ced-4e5b-a38c-343b4130511f" />
+
+# Edit Entry Information
+By selecting Edit Entry Information from the Action Menu you may modify existing data entries' properties. First enter the number to the corresponding entry as it appears in the console. 
+
+<img width="826" height="167" alt="image" src="https://github.com/user-attachments/assets/549bacd3-8a1d-4b58-9a95-b7501ea51bed" />
+
+Then select which property to edit. You will then be prompted to enter the property's information.
+
+<img width="342" height="159" alt="image" src="https://github.com/user-attachments/assets/a3efe141-e8d4-4189-a358-eff4e87de28d" />
+
+<img width="306" height="159" alt="image" src="https://github.com/user-attachments/assets/a4db1467-9e4d-4c95-b164-dcef02e8007e" />
+
+You may view your change by displaying the records once again. 
+
+# Delete Tracked Entry
+
+Similar to editing a tracked entry, you may select an entry number to delete the item entirely. Use display trip records to display the change. 
+
+<img width="824" height="165" alt="image" src="https://github.com/user-attachments/assets/2e4a4312-8c45-48cb-a831-ef132094a84f" />
+
+
+
+
